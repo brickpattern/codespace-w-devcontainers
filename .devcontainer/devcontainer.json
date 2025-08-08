@@ -1,0 +1,19 @@
+{
+  "name": "KIND Kubernetes Development",
+  "dockerFile": "Dockerfile",
+  "features": {},
+  "forwardPorts": [],
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      },
+      "extensions": [
+        "ms-kubernetes-tools.vscode-kubernetes-tools",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+  "postCreateCommand": "bash /workspace/scripts/setup.sh",
+  "remoteUser": "vscode"
+}

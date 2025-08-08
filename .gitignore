@@ -1,0 +1,21 @@
+# Kubernetes temporary files
+.kube/
+
+# Log files
+*.log
+
+# Local development files
+.env
+.env.*
+!.env.example
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
